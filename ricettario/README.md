@@ -6,9 +6,9 @@ Scegli una ricetta tra oltre 680 piatti dal mondo. Riesci a trovare gli ingredie
 
 ## Come partecipare
 
-> **Test Community · Italia.** La versione 1.3 è disponibile per i tester selezionati. Per ora il gruppo accetta solo utenti invitati. Se hai già accesso al test Alpha, passa direttamente al punto 2.
+> **Test Community · Italia.** La versione 1.3 è disponibile per i tester selezionati. Puoi iscriverti senza invito. Se hai già accesso al test Alpha, passa direttamente al punto 2.
 
-1. **[Apri il gruppo Google dei tester ↗](https://groups.google.com/g/effizio-ricettario-test)** con l’account del Play Store. Se hai ricevuto un invito, accettalo con lo stesso account. Per diventare tester devi confermare anche su Google Play.
+1. **[Apri il gruppo Google dei tester ↗](https://groups.google.com/g/effizio-ricettario-test)** con l’account del Play Store. Seleziona **Iscriviti al gruppo** e conferma. Per diventare tester devi confermare anche su Google Play.
 2. **[Diventa tester su Google Play ↗](https://play.google.com/apps/testing/it.ricettario.mondo)** e conferma la partecipazione. Se vedi “Sei un tester”, hai già aderito.
 3. Segui il link di Google Play per installare l’app. Provala più volte e, se puoi, mantieni l’adesione per almeno 14 giorni consecutivi.
 
@@ -22,9 +22,9 @@ Se l’app non compare, controlla di usare lo stesso account nel browser e sul t
 
 Pick a dish from over 680 recipes. Can you find the ingredients and follow the steps offline?
 
-> **Community test · Italy.** Version 1.3 is available to selected testers. The group is currently invite-only. If you already have Alpha access, skip to step 2.
+> **Community test · Italy.** Version 1.3 is available to selected testers. You can join without an invitation. If you already have Alpha access, skip to step 2.
 
-1. **[Open the testers’ Google Group ↗](https://groups.google.com/g/effizio-ricettario-test)** with your Play Store account. If you received an invitation, accept it with the same account. You still need to confirm on Google Play.
+1. **[Open the testers’ Google Group ↗](https://groups.google.com/g/effizio-ricettario-test)** with your Play Store account. Select **Join group** and confirm. You still need to confirm on Google Play.
 2. **[Become a tester on Google Play ↗](https://play.google.com/apps/testing/it.ricettario.mondo)** and confirm. “You are a tester” means you have already joined.
 3. Follow the Google Play link to install the app. Try it several times and please stay enrolled for at least 14 consecutive days if you can.
 
