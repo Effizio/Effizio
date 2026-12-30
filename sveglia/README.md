@@ -1,5 +1,7 @@
 # ⏰ Sveglia
 
+**Miocic Davide**
+
 Android · Test chiuso　 |　 [English ↓](#english)
 
 Prova il volume crescente, il timer e le sfide per spegnere la sveglia. Fai la prima prova di giorno e tieni una sveglia di riserva per gli impegni importanti.
