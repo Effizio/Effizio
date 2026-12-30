@@ -1,5 +1,7 @@
 # 🍅 Il Ricettario del Mondo
 
+**Miocic Davide**
+
 Android · Test chiuso　 |　 [English ↓](#english)
 
 Scegli una ricetta tra oltre 680 piatti dal mondo. Riesci a trovare gli ingredienti e a seguire la preparazione anche senza connessione?
