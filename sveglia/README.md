@@ -6,7 +6,7 @@ Prova il volume crescente, il timer e le sfide per spegnere la sveglia. Fai la p
 
 ## Come partecipare
 
-> **Test Community · Italia.** Le iscrizioni al gruppo sono aperte senza invito. Google ha approvato la versione 1.3, ma il download per Community è ancora in attesa di pubblicazione. Puoi completare il punto 1 ora. Se hai già accesso al test Alpha, passa direttamente al punto 2.
+> **Test Community · Italia.** Le iscrizioni al gruppo sono aperte senza invito. Google sta esaminando la versione 1.3 per Community. Potrai scaricarla dopo la pubblicazione. Puoi completare il punto 1 ora. Se hai già accesso al test Alpha, passa direttamente al punto 2.
 
 1. **[Apri il gruppo Google dei tester ↗](https://groups.google.com/g/effizio-sveglia-test)** con l’account del Play Store. Seleziona **Iscriviti al gruppo** e conferma. Per diventare tester devi confermare anche su Google Play.
 2. Se hai accesso ad Alpha o la versione Community è disponibile, **[diventa tester su Google Play ↗](https://play.google.com/apps/testing/it.davidemiocic.sveglia)** e conferma la partecipazione. Se vedi “Sei un tester”, hai già aderito.
@@ -22,7 +22,7 @@ Se l’app non compare, controlla di usare lo stesso account nel browser e sul t
 
 Try the rising alarm volume, timer and wake-up challenges. Test during the day first and keep a backup alarm for important commitments.
 
-> **Community test · Italy.** You can join the group without an invitation. Google has approved version 1.3, but the Community release is still pending publication. You can complete step 1 now. If you already have Alpha access, go straight to step 2.
+> **Community test · Italy.** You can join the group without an invitation. Google is reviewing version 1.3 for Community. You can download it once it is published. You can complete step 1 now. If you already have Alpha access, go straight to step 2.
 
 1. **[Open the testers’ Google Group ↗](https://groups.google.com/g/effizio-sveglia-test)** with your Play Store account. Select **Join group** and confirm. You still need to confirm on Google Play.
 2. If you have Alpha access or the Community release is available, **[become a tester on Google Play ↗](https://play.google.com/apps/testing/it.davidemiocic.sveglia)** and confirm. “You are a tester” means you have already joined.
