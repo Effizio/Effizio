@@ -6,9 +6,9 @@ Scegli una ricetta tra oltre 680 piatti dal mondo. Riesci a trovare gli ingredie
 
 ## Come partecipare
 
-> **Iscrizione autonoma in preparazione.** Per ora possono aderire gli account già autorizzati.
+> **Test Community · Italia.** La versione 1.3 è in revisione su Google Play. Per ora il gruppo accetta solo utenti invitati. Se hai già accesso al test Alpha, passa direttamente al punto 2.
 
-1. Accedi con l’account Google autorizzato che usi nel Play Store.
+1. **[Apri il gruppo Google dei tester ↗](https://groups.google.com/g/effizio-ricettario-test)** con l’account del Play Store e seleziona **Iscriviti al gruppo** quando disponibile. Per diventare tester devi confermare anche su Google Play.
 2. **[Diventa tester su Google Play ↗](https://play.google.com/apps/testing/it.ricettario.mondo)** e conferma la partecipazione. Se vedi “Sei un tester”, hai già aderito.
 3. Segui il link di Google Play per installare l’app. Provala più volte e, se puoi, mantieni l’adesione per almeno 14 giorni consecutivi.
 
@@ -22,9 +22,9 @@ Se l’app non compare, controlla di usare lo stesso account nel browser e sul t
 
 Pick a dish from over 680 recipes. Can you find the ingredients and follow the steps offline?
 
-> **Self-registration is being set up.** Only previously authorized accounts can join for now.
+> **Community test · Italy.** Version 1.3 is under review on Google Play. The group is currently invite-only. If you already have Alpha access, skip to step 2.
 
-1. Sign in with your authorized Play Store account.
+1. **[Open the testers’ Google Group ↗](https://groups.google.com/g/effizio-ricettario-test)** with your Play Store account and select **Join group** when available. You still need to confirm on Google Play.
 2. **[Become a tester on Google Play ↗](https://play.google.com/apps/testing/it.ricettario.mondo)** and confirm. “You are a tester” means you have already joined.
 3. Follow the Google Play link to install the app. Try it several times and please stay enrolled for at least 14 consecutive days if you can.
 
